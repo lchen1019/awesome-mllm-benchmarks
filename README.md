@@ -233,6 +233,7 @@ awesome-mllm-benchmarks/
 | **CRPE**          | [Paper](https://arxiv.org/abs/2403.11289) · [GitHub](https://github.com/THUDM/CogVLM2) · [HF](https://huggingface.co/datasets/THUDM/CRPE)                                      | 2024-03 | Tsinghua     |
 | **MME-RealWorld** | [Paper](https://arxiv.org/abs/2408.13257) · [GitHub](https://github.com/mme-realworld/mme-realworld) · [HF](https://huggingface.co/datasets/yifanzhang114/MME-RealWorld)       | 2024-08 | NJU          |
 | **WildVision**    | [Paper](https://arxiv.org/abs/2406.11069) · [GitHub](https://github.com/WildVision/WildVision-Bench) · [HF](https://huggingface.co/datasets/WildVision/wildvision-bench)       | 2024-06 | AI2          |
+| **ViRA-Bench**    | [Paper](https://arxiv.org/abs/2611.21605) · [GitHub](https://github.com/huawei-lin/ViRA) · [HF](https://huggingface.co/datasets/huaweilin/ViRA-Bench) |
 
 
 ### Grounding
@@ -381,6 +382,7 @@ awesome-mllm-benchmarks/
 | **ScreenSpot Pro**    | [Paper](https://arxiv.org/abs/2505.12370) · [GitHub](https://github.com/likaixin2000/ScreenSpot-Pro-GUI-Grounding) · [HF](https://huggingface.co/datasets/likaixin/ScreenSpot-Pro) | 2025-05 | Shanghai AI Lab |
 | **GDPval**            | [Paper](https://arxiv.org/abs/2510.04374) · [HF](https://huggingface.co/datasets/openai/gdpval)                                                                                   | 2025-10 | OpenAI          |
 | **GDPval-AA**         | [Paper](https://arxiv.org/abs/2510.04374) · [HF](https://huggingface.co/datasets/openai/gdpval) · [Leaderboard](https://artificialanalysis.ai/evaluations/gdpval-aa)             | 2025-10 | Artificial Analysis |
+| **ViRA-Bench**    | [Paper](https://arxiv.org/abs/2611.21605) · [GitHub](https://github.com/huawei-lin/ViRA) · [HF](https://huggingface.co/datasets/huaweilin/ViRA-Bench) |
 | **JobBench**          | [Paper](https://arxiv.org/abs/2605.26329) · [GitHub](https://github.com/Job-Bench/job-bench-eval) · [HF](https://huggingface.co/datasets/JobBench/job-bench)                     | 2026-05 | UW              |
 
 
