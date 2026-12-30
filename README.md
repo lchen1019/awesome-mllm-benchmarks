@@ -397,6 +397,7 @@ awesome-mllm-benchmarks/
 | **OSWorld**          | [Paper](https://arxiv.org/abs/2404.07972) · [GitHub](https://github.com/xlang-ai/OSWorld) · [HF](https://huggingface.co/datasets/xlangai/osworld) | 2024-04 | HKU          |
 | **WindowsAA**        | [Paper](https://arxiv.org/abs/2409.08264) · [GitHub](https://github.com/microsoft/WindowsAgentArena)                                              | 2024-09 | Microsoft    |
 | **Agents' Last Exam** | [Paper](https://arxiv.org/abs/2606.05405) · [GitHub](https://github.com/rdi-berkeley/agents-last-exam) · [HF](https://huggingface.co/datasets/agents-last-exam/agents-last-exam) | 2026-06 | UC Berkeley RDI |
+| **TickCUA Boards** | [Paper](https://arxiv.org/abs/2612.44286) · [GitHub](https://github.com/sunggukcha/tickcua) · [HF](https://huggingface.co/datasets/sungguk/TickCUA-Boards) | 2026-12 | — |
 
 
 
@@ -439,6 +440,7 @@ awesome-mllm-benchmarks/
 | ----------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- | ------------ |
 | **AutomationBench**     | [Paper](https://arxiv.org/abs/2604.18934) · [GitHub](https://github.com/zapier/AutomationBench)                                                                                             | 2026-04 | Zapier       |
 | **Toolathlon Verified** | [Paper](https://arxiv.org/abs/2510.25726) · [GitHub](https://github.com/hkust-nlp/Toolathlon) · [HF](https://huggingface.co/datasets/hkust-nlp/Toolathlon)                                  | 2026-06 | HKUST        |
+| **AICC Bench** | [Paper](https://arxiv.org/abs/2612.30293) · [GitHub](https://github.com/sunggukcha/aicc-bench) · [HF](https://huggingface.co/datasets/sungguk/aicc-bench) | 2026-12 | — |
 | **Terminal-Bench**      | [Paper](https://arxiv.org/abs/2601.11868) · [GitHub](https://github.com/harbor-framework/terminal-bench-2)                                                                                   | 2026-01 | Harbor       |
 
 **Agent / AI Research**
