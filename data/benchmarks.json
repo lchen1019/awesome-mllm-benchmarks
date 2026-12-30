@@ -8291,5 +8291,75 @@
     "hf_downloads_total": null,
     "organization": "NTU",
     "affiliation": "Nanyang Technological University; University College London; Alibaba Group"
+  },
+  {
+    "name": "AICC Bench",
+    "category": "Agent (Tool)",
+    "brief": "Search decisions and timely spoken answers in full-duplex calls.",
+    "detail": "",
+    "github_url": "https://github.com/sunggukcha/aicc-bench",
+    "github_stars": null,
+    "github_forks": null,
+    "github_description": null,
+    "hf_url": "https://huggingface.co/datasets/sungguk/aicc-bench",
+    "hf_downloads": null,
+    "hf_likes": null,
+    "paper_title": "AICC Bench: Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time?",
+    "paper_urls": [
+      "https://arxiv.org/abs/2612.30293"
+    ],
+    "paper_abstract": "AICC Bench tests when a voice assistant should search again based on evidence already retrieved. It distinguishes the onset of speech from the time a caller hears the correct answer. The held-out comparison covers 732 Web calls and 200 Docs calls.",
+    "paper_authors": [
+      "Sungguk Cha"
+    ],
+    "paper_published": "2026-12-18",
+    "paper_categories": [],
+    "homepage": "https://sunggukcha.github.io/aicc-bench/",
+    "has_samples": false,
+    "hf_tags": [],
+    "hf_license": "AICC Bench Non-Commercial Research License 1.0 + No Claude Exclusion",
+    "hf_created": null,
+    "hf_modified": null,
+    "github_topics": [],
+    "github_language": null,
+    "github_license": null,
+    "hf_downloads_total": null,
+    "organization": "",
+    "affiliation": ""
+  },
+  {
+    "name": "TickCUA Boards",
+    "category": "Agent (Computer)",
+    "brief": "Timed clicks on a changing job list after transient alerts.",
+    "detail": "",
+    "github_url": "https://github.com/sunggukcha/tickcua",
+    "github_stars": null,
+    "github_forks": null,
+    "github_description": null,
+    "hf_url": "https://huggingface.co/datasets/sungguk/TickCUA-Boards",
+    "hf_downloads": null,
+    "hf_likes": null,
+    "paper_title": "TickCUA: A Real-Time Computer-Use Agent with 0.2M Parameters",
+    "paper_urls": [
+      "https://arxiv.org/abs/2612.44286"
+    ],
+    "paper_abstract": "A computer-use agent monitors RGB screen frames and must act on a job alert after the rows move. Paired histories reverse the alert order and end on the same screen. The first click must select the right row within 600 ms of button enablement in both histories.",
+    "paper_authors": [
+      "Sungguk Cha"
+    ],
+    "paper_published": "2026-12-28",
+    "paper_categories": [],
+    "homepage": "https://sunggukcha.github.io/tickcua/",
+    "has_samples": false,
+    "hf_tags": [],
+    "hf_license": "CC BY 4.0",
+    "hf_created": null,
+    "hf_modified": null,
+    "github_topics": [],
+    "github_language": null,
+    "github_license": null,
+    "hf_downloads_total": null,
+    "organization": "",
+    "affiliation": ""
   }
 ]
